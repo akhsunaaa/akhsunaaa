@@ -41,8 +41,8 @@
 <br />
 
 #
-> ### `💭 Love me only till Spring 🌸`
-> <img src = "https://count.getloli.com/@akhsunaaa?name=akhsuna&theme=love-and-deepspace&align=center&pixeleted=0&darkmode=auto">
+> ### `💭 남의 꿈에 갇혀 살지 마 🌸`
+> <img src = "https://count.getloli.com/@akhsunaaa?name=akhsuna&theme=love-and-deepspace&align=center&pixeleted=1&darkmode=0">
 #
 
 
