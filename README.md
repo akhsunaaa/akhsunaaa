@@ -55,8 +55,8 @@
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=akhsunaaa&layout=compact&exclude_lang=java+r&theme=default&exclude_repo=github-readme-stats,akhsunaaa.github.io#gh-light-mode-only)](https://github.com/stats-organization/github-stats-extended#gh-light-mode-only)
 <br />
 
-![](https://github-profile-trophy.vercel.app/?username=akhsunaaa&show_icons=true&theme=radical#gh-dark-mode-only)
-![](https://trophy.benkou.dev/?username=akhsunaaa&theme=radical&margin-w=15&margin-h=15#gh-dark-mode-only)
-![](https://trophy.benkou.dev/?username=akhsunaaa&theme=flat&margin-w=15&margin-h=15#gh-light-mode-only)
+
+![trophy](./trophy-dark.svg#gh-dark-mode-only)
+![trophy](./trophy-light.svg#gh-light-mode-only)
 
 <!-- <img src="https://count.getloli.com/get/@akhsunaaa?theme=rule23"> -->
