@@ -10,6 +10,15 @@
 <!-- <img src="https://profile-counter.glitch.me/anu723jain/count.svg"/> -->
 </p>
 
+<a href="https://info.flagcounter.com/lcff">
+  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="80" height="1" alt="" align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://s05.flagcounter.com/count2/lcff/bg_0D1117/txt_E6EDF3/border_30363D/columns_2/maxflags_6/viewers_0/labels_0/pageviews_1/flags_0/percent_0/">
+    <source media="(prefers-color-scheme: light)" srcset="https://s05.flagcounter.com/count2/lcff/bg_FFFFFF/txt_1F2328/border_D0D7DE/columns_2/maxflags_6/viewers_0/labels_0/pageviews_1/flags_0/percent_0/">
+    <img alt="Flag Counter" src="https://s05.flagcounter.com/count2/lcff/bg_FFFFFF/txt_1F2328/border_D0D7DE/columns_2/maxflags_6/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" align="right">
+  </picture>
+</a>
+
 👩‍💻 Electronics Engineer who loves to learn and try out everything, be it tech or non-tech!<br/>
 🎨 Love making portraits [✨ART✨](https://www.instagram.com/akhsuna_art)<br/>
 ✈️ Here's my "so-called" [creator's page](https://www.instagram.com/map.of.akhsuna)<br/>
@@ -42,7 +51,7 @@
 
 #
 > ### `💭 남의 꿈에 갇혀 살지 마 🌸`
-> <img src = "https://count.getloli.com/@akhsunaaa?name=akhsuna&theme=love-and-deepspace&align=center&pixeleted=1&darkmode=0">
+> <img src = "https://count.getloli.com/@akhsunaaa?name=akhsuna&theme=love-and-deepspace&align=center&scale=0.6&pixeleted=1&darkmode=0">
 #
 
 
