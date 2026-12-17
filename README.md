@@ -23,7 +23,7 @@
 🎨 Love making portraits [✨ART✨](https://www.instagram.com/akhsuna_art)<br/>
 ✈️ Here's my "so-called" [creator's page](https://www.instagram.com/map.of.akhsuna)<br/>
 🎮 Genshin Impact anyone?<br/>
-🌈 Want to start posting on YouTube, but I'm too lazy to edit. Need motivation here 😭<br/>
+🌈 Want to start posting on YouTube, but I'm too sleepy to edit. Need motivation here 😭<br/>
 <!-- 👩‍🎓 Studying Electronics and Communications Engineering AIML at MIT World Peace University, Pune, India<br/> -->
 <!-- 💭 Currently learning about game development and Unity-3d<br/> -->
 ---
