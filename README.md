@@ -28,6 +28,14 @@
 <!-- 💭 Currently learning about game development and Unity-3d<br/> -->
 ---
 
+### 📌 Featured Projects
+
+| | | |
+| :---: | :---: | :---: |
+| [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=3D-Reconstruction-from-Stereo-Images&theme=radical#gh-dark-mode-only)](https://github.com/akhsunaaa/3D-Reconstruction-from-Stereo-Images#gh-dark-mode-only) [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=3D-Reconstruction-from-Stereo-Images&theme=default#gh-light-mode-only)](https://github.com/akhsunaaa/3D-Reconstruction-from-Stereo-Images#gh-light-mode-only) | [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=Information-Extraction-from-Technical-Documents-using-NLP&theme=radical#gh-dark-mode-only)](https://github.com/akhsunaaa/Information-Extraction-from-Technical-Documents-using-NLP#gh-dark-mode-only) [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=Information-Extraction-from-Technical-Documents-using-NLP&theme=default#gh-light-mode-only)](https://github.com/akhsunaaa/Information-Extraction-from-Technical-Documents-using-NLP#gh-light-mode-only) | [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=Pixel-Portal&theme=radical#gh-dark-mode-only)](https://github.com/akhsunaaa/Pixel-Portal#gh-dark-mode-only) [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=akhsunaaa&repo=Pixel-Portal&theme=default#gh-light-mode-only)](https://github.com/akhsunaaa/Pixel-Portal#gh-light-mode-only) |
+
+---
+
 ### 🧰 Languages and Tools
 
 
