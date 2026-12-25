@@ -77,3 +77,5 @@
 ![trophy](./trophy-light.svg#gh-light-mode-only)
 
 <!-- <img src="https://count.getloli.com/get/@akhsunaaa?theme=rule23"> -->
+
+![](https://profile-view-ping.anu723jain.workers.dev/pixel.svg?label=main&tz=Asia/Kolkata)
